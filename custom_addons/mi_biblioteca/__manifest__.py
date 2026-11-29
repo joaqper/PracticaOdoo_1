@@ -2,7 +2,7 @@
   'name': 'Biblioteca',
   'version': '19.0.2.0.0',
   'summary': 'Catálogo de libros y préstamos',
-  'author': 'Tu nombre',
+  'author': 'Joaquín',
   'license': 'LGPL-3',
   'depends': ['base', 'contacts'],
   'data': [
